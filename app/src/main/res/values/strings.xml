@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Instagram Filter</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_statistics">Statistics</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">Instagram Content Filter</string>
+    <string name="accessibility_service_description">Monitors Instagram to block Reels feed and filter the Explore page. Only content from followed accounts and shared Reels from friends are allowed.</string>
+
+    <!-- Main screen -->
+    <string name="service_status_active">Service Active</string>
+    <string name="service_status_inactive">Service Inactive</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="label_block_reels">Block Reels Feed</string>
+    <string name="desc_block_reels">Prevents the automatic Reels feed from loading. You can still view Reels sent by friends.</string>
+    <string name="label_filter_explore">Filter Explore Page</string>
+    <string name="desc_filter_explore">Replaces the Explore page with posts only from accounts you follow.</string>
+    <string name="label_disable_scroll">Disable Reel Scrolling</string>
+    <string name="desc_disable_scroll">Prevents scrolling to the next Reel when viewing a shared Reel from a friend.</string>
+    <string name="stats_title">Cumulative Statistics</string>
+    <string name="stats_reels_blocked">Reels Blocked</string>
+    <string name="stats_explore_blocked">Explore Intercepts</string>
+    <string name="stats_scroll_prevented">Scroll Events Prevented</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_clear_stats">Clear Statistics</string>
+
+    <!-- Settings screen -->
+    <string name="settings_general_title">General</string>
+    <string name="settings_filter_title">Filtering Options</string>
+    <string name="settings_whitelist_title">Whitelist</string>
+    <string name="settings_whitelist_hint">Enter Instagram username</string>
+    <string name="settings_whitelist_add">Add to Whitelist</string>
+    <string name="settings_whitelist_empty">No whitelisted accounts</string>
+    <string name="settings_whitelist_desc">Accounts in this list will always be visible, even in the Explore page.</string>
+    <string name="settings_clear_stats">Clear All Statistics</string>
+    <string name="settings_stats_cleared">Statistics cleared</string>
+    <string name="settings_whitelist_added">Account added to whitelist</string>
+    <string name="settings_whitelist_removed">Account removed from whitelist</string>
+    <string name="settings_whitelist_exists">Account already in whitelist</string>
+
+    <!-- Overlay / scroll disabled -->
+    <string name="scroll_disabled_message">Scroll disabled\nReels browsing is restricted</string>
+
+    <!-- Help / FAQ -->
+    <string name="help_title">How it works</string>
+    <string name="help_body">This app uses Android\'s Accessibility Service to monitor Instagram and filter content:\n\n• <b>Block Reels Feed</b>: When Instagram navigates to the Reels tab, the app automatically navigates back, preventing you from seeing the feed.\n\n• <b>Filter Explore</b>: When you open the Explore page, the app redirects you away from random content recommendations.\n\n• <b>Disable Reel Scrolling</b>: When viewing a Reel shared by a friend in Direct Messages, an overlay prevents you from swiping to the next Reel.\n\nNo data leaves your device. All settings are stored locally.</string>
+
+    <!-- Errors and status -->
+    <string name="error_accessibility_not_enabled">Please enable the Accessibility Service to use this app.</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+</resources>
